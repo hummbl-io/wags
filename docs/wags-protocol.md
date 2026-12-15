@@ -1,8 +1,10 @@
 # wags Protocol Specification (v0.2.0)
 
-**Status:** DRAFT / PROPOSED  
-**Author:** Multi-Agent Collective (`alice`, `gemini`, `operator`)  
-**Date:** 2026-08-23  
+**Status:** DRAFT / PROPOSED
+
+**Author:** Multi-Agent Collective (`alice`, `gemini`, `operator`)
+
+**Date:** 2026-08-23
 
 ---
 
