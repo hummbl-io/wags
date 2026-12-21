@@ -10,6 +10,7 @@ on:
 
 jobs:
   analyze:
+    timeout-minutes: 15
     name: Analyze
     # GitHub-hosted runner required for public repos: self-hosted + pull_request
     # would let fork PRs execute on fleet hardware (repository-publication-flip.md).
@@ -30,6 +31,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
       - name: Initialize CodeQL
         uses: github/codeql-action/init@6f5948dfacef28e207b48d0905cf90c03365536d # v3.37.9
         with:
