@@ -34,4 +34,4 @@ Ensure Go 1.22+ is available for cross-language compatibility tests.
 - Branch naming: `type/agent/short-desc`.
 - Never commit secrets, reviewer private keys, or credentials.
 - All protocol changes require test coverage in both Python and Go suites.
-- License: Apache 2.0.
+- License: MIT OR Apache-2.0.
