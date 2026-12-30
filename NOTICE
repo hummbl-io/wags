@@ -1,9 +1,10 @@
 wags - Lightweight, polyglot, air-gappable multi-agent peer review protocol
 Copyright 2026 Reuben Bowlby
 
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+This repository is dual-licensed under either the MIT License or the
+Apache License, Version 2.0 (see LICENSE-MIT and LICENSE-APACHE). Where
+the Apache License applies, you may not use this file except in
+compliance with the License. You may obtain a copy of the License at
 
     http://www.apache.org/licenses/LICENSE-2.0
 
